@@ -101,10 +101,10 @@ for large campaigns (the driver itself also runs on a laptop).
 
 ## Citation
 
-If you use this workflow, please cite:
+If you use this workflow, please cite the repository.
 
-> Calò M., Monteiro R. *A scalable high-performance computing workflow for large-scale
-> OpenSeesPy simulation campaigns.* [journal, year, DOI to be completed]
+A technical note describing the workflow is currently under review; the reference
+will be added here once published.
 
 ## License
 
