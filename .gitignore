@@ -1,0 +1,5 @@
+OUTPUT/
+logs/
+ground_motions/
+__pycache__/
+*.pyc

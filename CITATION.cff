@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use this workflow, please cite it as below."
+title: "OpenSeesPy campaigns on HPC with SLURM job arrays"
+authors:
+  - family-names: "Calò"
+    given-names: "Mattia"
+  - family-names: "Monteiro"
+    given-names: "Ricardo"
+license: MIT
+version: 1.0.0
+date-released: 2026-12-02
